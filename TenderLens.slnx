@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TenderLens.AppHost/TenderLens.AppHost.csproj" />
+    <Project Path="src/TenderLens.Contracts/TenderLens.Contracts.csproj" />
+    <Project Path="src/TenderLens.Infrastructure/TenderLens.Infrastructure.csproj" />
+    <Project Path="src/TenderLens.Ingestion.Worker/TenderLens.Ingestion.Worker.csproj" />
+    <Project Path="src/TenderLens.Ingestion/TenderLens.Ingestion.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TenderLens.IntegrationTests/TenderLens.IntegrationTests.csproj" />
+    <Project Path="tests/TenderLens.ResilienceTests/TenderLens.ResilienceTests.csproj" />
+    <Project Path="tests/TenderLens.UnitTests/TenderLens.UnitTests.csproj" />
+  </Folder>
+</Solution>
